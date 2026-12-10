@@ -1,0 +1,37 @@
+kod,gorev,kategori,efor_saat,deger_puani,oran,acgozlu,en_iyi,deger_oncelikli
+G01,Fresh Pass 2. sezon içerikleri,LiveOps,60,85,1.417,0,0,1
+G02,Market League lig sistemi,LiveOps,72,80,1.111,0,0,1
+G03,40 yeni bölüm paketi,İçerik,56,70,1.250,0,0,1
+G04,Web/YouTube Playables sürümü,Platform,80,60,0.750,0,0,0
+G05,Last Cart Standing etkinliği,LiveOps,48,58,1.208,0,0,1
+G06,Market Stamp Rally etkinliği,LiveOps,40,55,1.375,0,0,0
+G07,Bulut kayıt (Mobiza Auth ile),Altyapı,40,52,1.300,0,0,0
+G08,Delivery Dash etkinliği,LiveOps,36,50,1.389,0,0,0
+G09,Reklam mediasyonu şelale optimizasyonu,Gelir,22,48,2.182,1,1,0
+G10,Deep Harvest etkinliği,LiveOps,44,46,1.045,0,0,0
+G11,Bölüm zorluk dengeleme (simülasyonla),İçerik,24,45,1.875,1,1,0
+G12,Eğitim (tutorial) akışını sadeleştirme,Oyuncu deneyimi,20,44,2.200,1,1,0
+G13,Stockroom Vault etkinliği,LiveOps,32,42,1.312,0,0,0
+G14,Çökme raporları ve kritik hata düzeltmeleri,Kalite,16,42,2.625,1,1,0
+G15,İki yeni güçlendirici (booster),Oynanış,34,40,1.176,0,0,0
+G16,Düşük donanım performans iyileştirmesi,Kalite,36,39,1.083,0,0,0
+G17,Ödüllü reklam yerleşimleri,Gelir,14,38,2.714,1,1,0
+G18,A/B test altyapısı,Altyapı,28,37,1.321,0,0,0
+G19,Remote config ve acil kapatma anahtarı,Altyapı,18,36,2.000,1,1,0
+G20,Mağaza ekranını yeniden tasarlama,Gelir,30,35,1.167,0,0,0
+G21,Çevrimdışı ilerleme günlüğü,Altyapı,28,34,1.214,0,0,0
+G22,Başlangıç paketi (starter pack) satın alımı,Gelir,12,33,2.750,1,1,0
+G23,İdempotent ödül talepleri,Altyapı,20,32,1.600,1,1,0
+G24,Yerelleştirme: Almanca ve İspanyolca,Büyüme,26,31,1.192,0,0,0
+G25,Sunucu zamanı doğrulaması (hile önleme),Altyapı,16,30,1.875,1,1,0
+G26,Liderlik tablosu sezon kapanışı,LiveOps,24,30,1.250,0,1,0
+G27,Günlük giriş ödülü takvimi,LiveOps,14,29,2.071,1,1,0
+G28,Arkadaş davet sistemi,Büyüme,32,28,0.875,0,0,0
+G29,Yerelleştirme: Japonca ve Korece,Büyüme,30,27,0.900,0,0,0
+G30,İlk oturum (FTUE) analitik hunileri,Analitik,10,26,2.600,1,1,0
+G31,Push bildirim kampanyaları,Büyüme,12,25,2.083,1,1,0
+G32,Uygulama boyutunu küçültme,Kalite,18,24,1.333,0,0,0
+G33,Mağaza görselleri ve ASO güncellemesi,Büyüme,8,22,2.750,1,1,0
+G34,Renk körü modu,Erişilebilirlik,10,15,1.500,1,1,0
+G35,Ses ve müzik paketini yenileme,Oyuncu deneyimi,16,14,0.875,1,0,0
+G36,Oyun içi destek formu,Oyuncu deneyimi,8,12,1.500,1,0,0

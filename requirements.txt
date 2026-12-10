@@ -1,0 +1,5 @@
+# Algoritmalar yalnızca Python standart kütüphanesini kullanır.
+# Aşağıdakiler grafik çizimi ve (isteğe bağlı) sonuç doğrulaması içindir.
+matplotlib>=3.5      # grafikler (deneyler/analiz.py, uygulama/sprint_planlama.py)
+numpy>=1.21          # matplotlib ve SciPy bağımlılığı
+scipy>=1.9           # İSTEĞE BAĞLI: yalnızca sonuç doğrulama (MILP). Kurulu değilse ilgili test atlanır.
