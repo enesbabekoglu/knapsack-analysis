@@ -1,0 +1,4 @@
+Tarih          : 2026-12-10 21:41
+Python         : 3.13.7 (CPython)
+İşletim sistemi: macOS-27.2.1-arm64-arm-64bit-Mach-O
+İşlemci        : arm

@@ -1,0 +1,37 @@
+kod,gorev,kategori,efor_saat,deger_puani
+G01,Fresh Pass 2. sezon içerikleri,LiveOps,60,85
+G02,Market League lig sistemi,LiveOps,72,80
+G03,40 yeni bölüm paketi,İçerik,56,70
+G04,Web/YouTube Playables sürümü,Platform,80,60
+G05,Last Cart Standing etkinliği,LiveOps,48,58
+G06,Market Stamp Rally etkinliği,LiveOps,40,55
+G07,Bulut kayıt (Mobiza Auth ile),Altyapı,40,52
+G08,Delivery Dash etkinliği,LiveOps,36,50
+G09,Reklam mediasyonu şelale optimizasyonu,Gelir,22,48
+G10,Deep Harvest etkinliği,LiveOps,44,46
+G11,Bölüm zorluk dengeleme (simülasyonla),İçerik,24,45
+G12,Eğitim (tutorial) akışını sadeleştirme,Oyuncu deneyimi,20,44
+G13,Stockroom Vault etkinliği,LiveOps,32,42
+G14,Çökme raporları ve kritik hata düzeltmeleri,Kalite,16,42
+G15,İki yeni güçlendirici (booster),Oynanış,34,40
+G16,Düşük donanım performans iyileştirmesi,Kalite,36,39
+G17,Ödüllü reklam yerleşimleri,Gelir,14,38
+G18,A/B test altyapısı,Altyapı,28,37
+G19,Remote config ve acil kapatma anahtarı,Altyapı,18,36
+G20,Mağaza ekranını yeniden tasarlama,Gelir,30,35
+G21,Çevrimdışı ilerleme günlüğü,Altyapı,28,34
+G22,Başlangıç paketi (starter pack) satın alımı,Gelir,12,33
+G23,İdempotent ödül talepleri,Altyapı,20,32
+G24,Yerelleştirme: Almanca ve İspanyolca,Büyüme,26,31
+G25,Sunucu zamanı doğrulaması (hile önleme),Altyapı,16,30
+G26,Liderlik tablosu sezon kapanışı,LiveOps,24,30
+G27,Günlük giriş ödülü takvimi,LiveOps,14,29
+G28,Arkadaş davet sistemi,Büyüme,32,28
+G29,Yerelleştirme: Japonca ve Korece,Büyüme,30,27
+G30,İlk oturum (FTUE) analitik hunileri,Analitik,10,26
+G31,Push bildirim kampanyaları,Büyüme,12,25
+G32,Uygulama boyutunu küçültme,Kalite,18,24
+G33,Mağaza görselleri ve ASO güncellemesi,Büyüme,8,22
+G34,Renk körü modu,Erişilebilirlik,10,15
+G35,Ses ve müzik paketini yenileme,Oyuncu deneyimi,16,14
+G36,Oyun içi destek formu,Oyuncu deneyimi,8,12
