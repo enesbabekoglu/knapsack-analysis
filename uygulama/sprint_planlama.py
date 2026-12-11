@@ -185,10 +185,11 @@ def tarama_grafigi(tarama: list[dict]) -> None:
     """Kapasiteye göre toplam değer ve sapma grafiği (iki ayrı panel, tek eksenli)."""
     try:
         from deneyler.analiz import _matplotlib
+        plt = _matplotlib()
     except ImportError:
+        print("matplotlib kurulu değil: kapasite taraması grafiği atlandı.")
         return
-    plt = _matplotlib()
-    W = [r["W"] for r in tarama]
+    W =[r["W"] for r in tarama]
     sekil, (sol, sag) = plt.subplots(1, 2, figsize=(12, 4.4))
 
     # Sol panel: toplam değer
